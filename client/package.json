@@ -1,0 +1,33 @@
+{
+  "name": "engloray-event-booking-client",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Frontend client for ENGLORAY Smart Event Booking System",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@supabase/supabase-js": "^2.120.0",
+    "framer-motion": "^12.0.0",
+    "gsap": "^3.15.1",
+    "jspdf": "^4.2.1",
+    "lenis": "^1.3.30",
+    "lucide-react": "^0.474.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.5",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.1.0"
+  }
+}
