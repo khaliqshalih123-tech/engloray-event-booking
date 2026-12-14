@@ -56,9 +56,7 @@ export async function downloadTicketPDF(booking) {
   doc.text(`Venue: ${booking.venue || booking.location || ''}`, 16, 74);
   doc.text(`Attendee: ${booking.customerName || booking.attendee_name || 'Guest'}`, 16, 82);
   doc.text(
-    `Tickets: ${booking.quantity || booking.ticket_quantity}   |   Total: INR ${Number(
-      booking.totalAmount ?? booking.total_amount ?? 0
-    ).toLocaleString('en-IN')}`,
+    `Tickets: ${booking.quantity || booking.ticket_quantity}   |   Registration: Free Entry`,
     16,
     90
   );

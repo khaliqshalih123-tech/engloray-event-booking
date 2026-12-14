@@ -106,10 +106,10 @@ export function EventCard({ event }) {
         <div className="mt-5 flex items-center justify-between border-t border-subtle pt-4">
           <div>
             <span className="block text-[10px] uppercase tracking-wider text-muted">
-              Starting from
+              Registration
             </span>
-            <span className="font-heading text-xl font-bold text-neon-gradient">
-              ₹{event.price.toLocaleString('en-IN')}
+            <span className="font-heading text-base font-bold text-neon-gradient sm:text-lg">
+              Free Entry
             </span>
           </div>
 

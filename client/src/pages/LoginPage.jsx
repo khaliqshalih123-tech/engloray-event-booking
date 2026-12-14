@@ -270,8 +270,7 @@ export default function LoginPage() {
                         </p>
                         <p className="truncate text-[10px] text-[#CBD5E1]">
                           {selectedBooking.qty}{' '}
-                          {selectedBooking.qty === 1 ? 'pass' : 'passes'} • ₹
-                          {Number(selectedBooking.total).toLocaleString('en-IN')} •{' '}
+                          {selectedBooking.qty === 1 ? 'pass' : 'passes'} • Free Entry •{' '}
                           {selectedBooking.dateLabel}
                         </p>
                       </div>

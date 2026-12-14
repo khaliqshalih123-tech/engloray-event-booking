@@ -189,7 +189,7 @@ export default function BookingSuccessPage() {
                 </p>
                 <p className="flex items-center gap-2">
                   <Ticket className="h-3.5 w-3.5 text-[#3B82F6]" />
-                  {booking.quantity} Ticket(s) • ₹{booking.totalAmount.toLocaleString('en-IN')}
+                  {booking.quantity} Pass{booking.quantity === 1 ? '' : 'es'} • Free Registration
                 </p>
               </div>
               <p className="pt-1 text-xs text-muted">

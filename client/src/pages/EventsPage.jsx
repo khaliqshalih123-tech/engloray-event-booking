@@ -283,23 +283,6 @@ export default function EventsPage() {
               </div>
 
               <div className="flex items-center gap-2 rounded-xl border border-subtle bg-main px-3 py-2.5">
-                <SlidersHorizontal className="h-4 w-4 shrink-0 text-[#3B82F6]" />
-                <select
-                  id="events-filter-price"
-                  name="priceRange"
-                  value={priceRange}
-                  onChange={(e) => setPriceRange(e.target.value)}
-                  aria-label="Filter by price range"
-                  className="w-full bg-transparent text-xs font-medium text-main focus:outline-none"
-                >
-                  <option value="All">Price Range: All</option>
-                  <option value="under-800">Under ₹800</option>
-                  <option value="800-1200">₹800 – ₹1,200</option>
-                  <option value="above-1200">Above ₹1,200</option>
-                </select>
-              </div>
-
-              <div className="flex items-center gap-2 rounded-xl border border-subtle bg-main px-3 py-2.5">
                 <select
                   id="events-sort"
                   name="sortBy"
@@ -309,8 +292,6 @@ export default function EventsPage() {
                   className="w-full bg-transparent text-xs font-medium text-main focus:outline-none"
                 >
                   <option value="featured">Sort: Upcoming</option>
-                  <option value="price-asc">Price: Low to High</option>
-                  <option value="price-desc">Price: High to Low</option>
                 </select>
               </div>
             </div>

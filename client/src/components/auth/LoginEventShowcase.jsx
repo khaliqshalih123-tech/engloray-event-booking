@@ -465,8 +465,8 @@ export function LoginEventShowcase({
                     <Users className="h-3 w-3 text-[#00D4FF]" />
                     {current.seatsAvailable} seats left
                   </span>
-                  <span className="font-semibold text-[#00D4FF]">
-                    ₹{Number(current.price).toLocaleString('en-IN')}
+                  <span className="font-semibold text-emerald-400">
+                    Free Entry
                   </span>
                 </div>
               </div>
@@ -546,8 +546,8 @@ export function LoginEventShowcase({
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
-            <span className="hidden rounded-full border border-[#A855F7]/40 bg-[#A855F7]/15 px-2.5 py-1 text-[11px] font-bold text-[#E9D5FF] sm:inline-flex">
-              ₹{Number(subtotal).toLocaleString('en-IN')}
+            <span className="hidden rounded-full border border-emerald-500/40 bg-emerald-500/15 px-2.5 py-1 text-[11px] font-bold text-emerald-300 sm:inline-flex">
+              Free Entry
             </span>
             <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white">
               <ChevronDown
@@ -618,8 +618,8 @@ export function LoginEventShowcase({
                           </div>
                         </div>
                         <div className="flex shrink-0 items-center gap-2">
-                          <span className="text-[11px] font-bold text-[#00D4FF]">
-                            ₹{Number(slide.price).toLocaleString('en-IN')}
+                          <span className="text-[11px] font-bold text-emerald-400">
+                            Free
                           </span>
                           {isSelected && (
                             <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#00D4FF] text-[#050814]">
@@ -640,10 +640,10 @@ export function LoginEventShowcase({
                     <p className="text-[10px] font-bold uppercase tracking-wider text-[#94A3B8]">
                       Number of Passes
                     </p>
-                    <p className="font-heading text-base font-bold text-white">
-                      ₹{Number(subtotal).toLocaleString('en-IN')}
+                    <p className="font-heading text-base font-bold text-emerald-400">
+                      Free Entry
                       <span className="ml-1.5 text-[11px] font-normal text-[#94A3B8]">
-                        total
+                        ({clampedQty} {clampedQty === 1 ? 'pass' : 'passes'})
                       </span>
                     </p>
                   </div>

@@ -208,9 +208,9 @@ export default function BookingPage() {
               </div>
 
               <div className="flex items-center justify-between text-secondary">
-                <span>Ticket Price</span>
-                <span className="font-semibold text-main">
-                  ₹{event.price.toLocaleString('en-IN')}
+                <span>Registration</span>
+                <span className="font-semibold text-emerald-400">
+                  Free Entry
                 </span>
               </div>
 
@@ -242,9 +242,9 @@ export default function BookingPage() {
               </div>
 
               <div className="flex items-center justify-between border-t border-subtle pt-4 font-heading text-xl font-bold text-main">
-                <span>Estimated Total</span>
+                <span>Total Due</span>
                 <span className="text-[#00D4FF]">
-                  ₹{totalAmount.toLocaleString('en-IN')}
+                  Free ({quantity} {quantity === 1 ? 'Pass' : 'Passes'})
                 </span>
               </div>
             </div>

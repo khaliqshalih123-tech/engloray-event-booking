@@ -181,9 +181,9 @@ export default function EventDetailsPage() {
                 <div className="flex items-start gap-3">
                   <Ticket className="mt-0.5 h-5 w-5 text-[#3B82F6]" />
                   <div>
-                    <p className="text-xs text-muted">Ticket Price</p>
+                    <p className="text-xs text-muted">Registration</p>
                     <p className="font-heading text-lg font-bold text-[#00D4FF]">
-                      ₹{event.price.toLocaleString('en-IN')} onwards
+                      Free Entry
                     </p>
                   </div>
                 </div>
@@ -291,19 +291,17 @@ export default function EventDetailsPage() {
 
               <div className="mt-5 space-y-2 border-t border-subtle pt-4 text-sm">
                 <div className="flex justify-between text-secondary">
-                  <span>
-                    ₹{event.price.toLocaleString('en-IN')} × {soldOut ? 0 : quantity}
-                  </span>
-                  <span>₹{(soldOut ? 0 : total).toLocaleString('en-IN')}</span>
+                  <span>Selected Passes</span>
+                  <span>{soldOut ? 0 : quantity}</span>
                 </div>
                 <div className="flex justify-between text-secondary">
                   <span>Reservation Type</span>
-                  <span className="text-emerald-400">No Payment Required</span>
+                  <span className="text-emerald-400">Free — No Payment Required</span>
                 </div>
                 <div className="flex justify-between border-t border-subtle pt-3 font-heading text-lg font-bold text-main">
-                  <span>Estimated Total</span>
+                  <span>Total Due</span>
                   <span className="text-[#00D4FF]">
-                    ₹{(soldOut ? 0 : total).toLocaleString('en-IN')}
+                    Free
                   </span>
                 </div>
               </div>

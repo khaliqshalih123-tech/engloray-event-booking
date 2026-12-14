@@ -658,7 +658,7 @@ export default function HomePage() {
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#3B82F6]" />
-                <span>Select seats and confirm booking with transparent ₹ pricing.</span>
+                <span>Select seats and confirm your free registration in seconds.</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#3B82F6]" />

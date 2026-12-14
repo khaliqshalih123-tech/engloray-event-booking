@@ -101,7 +101,7 @@ export default function AdminDashboardPage() {
     venue: '',
     event_date: '',
     start_time: '19:00',
-    ticket_price: '999',
+    ticket_price: '0',
     total_seats: '500',
     description: '',
   });
@@ -271,7 +271,7 @@ export default function AdminDashboardPage() {
       'Attendee Name',
       'Attendee Email',
       'Tickets',
-      'Total (INR)',
+      'Registration',
       'Booking Status',
       'Ticket Status',
       'Created At',
@@ -284,7 +284,7 @@ export default function AdminDashboardPage() {
         b.profiles?.full_name || '',
         b.profiles?.email || '',
         b.ticket_quantity,
-        b.total_amount,
+        'Free',
         b.booking_status,
         b.ticket_status,
         b.created_at ? new Date(b.created_at).toLocaleString('en-IN') : '',
@@ -315,7 +315,7 @@ export default function AdminDashboardPage() {
       venue: '',
       event_date: '',
       start_time: '19:00',
-      ticket_price: '999',
+      ticket_price: '0',
       total_seats: '500',
       description: '',
     });
@@ -607,9 +607,9 @@ export default function AdminDashboardPage() {
                   accent: 'text-[#A855F7]',
                 },
                 {
-                  label: "Today's Revenue",
-                  value: loading ? '—' : formatCurrency(analytics.todayRevenue),
-                  sub: 'confirmed total',
+                  label: "Today's Free Passes",
+                  value: loading ? '—' : analytics.todayTickets,
+                  sub: 'no payment required',
                   accent: 'text-emerald-300',
                 },
                 {
@@ -672,10 +672,10 @@ export default function AdminDashboardPage() {
                 glow: 'from-[#3B82F6]/20 to-[#00D4FF]/10 text-[#60a5fa]',
               },
               {
-                label: 'Total Revenue',
-                val: formatCurrency(stats?.total_revenue ?? 0),
+                label: 'Confirmed Bookings',
+                val: stats?.confirmed_bookings ?? 0,
                 sub: `${analytics.occupancyPct}% seats reserved`,
-                icon: IndianRupee,
+                icon: Ticket,
                 glow: 'from-emerald-500/20 to-[#00D4FF]/10 text-emerald-300',
               },
             ].map((stat, idx) => {
@@ -734,7 +734,7 @@ export default function AdminDashboardPage() {
                         className="group relative flex flex-1 flex-col items-center gap-2"
                       >
                         <div className="pointer-events-none absolute -top-11 z-10 hidden whitespace-nowrap rounded-lg border border-[#00D4FF]/40 bg-[#0A0F1F] px-2.5 py-1 text-[10px] font-medium text-main shadow-lg group-hover:block">
-                          {day.tickets} ticket(s) · {formatCurrency(day.revenue)}
+                          {day.tickets} pass(es) registered
                         </div>
                         <span className="text-[10px] font-semibold text-secondary">
                           {day.tickets > 0 ? day.tickets : ''}
@@ -859,7 +859,7 @@ export default function AdminDashboardPage() {
                       <th className="px-5 py-3">Event</th>
                       <th className="px-4 py-3">Category</th>
                       <th className="px-4 py-3">City</th>
-                      <th className="px-4 py-3">Price</th>
+                      <th className="px-4 py-3">Entry</th>
                       <th className="px-4 py-3">Capacity</th>
                       <th className="px-4 py-3">Status</th>
                       <th className="px-5 py-3 text-right">Actions</th>
@@ -894,7 +894,7 @@ export default function AdminDashboardPage() {
                             <td className="px-4 py-3 text-secondary">{ev.category}</td>
                             <td className="px-4 py-3 text-secondary">{ev.location}</td>
                             <td className="px-4 py-3 font-semibold text-[#00D4FF]">
-                              {formatCurrency(ev.price)}
+                              <span className="font-semibold text-emerald-300">Free</span>
                             </td>
                             <td className="px-4 py-3">
                               <div className="w-28">
@@ -1017,7 +1017,7 @@ export default function AdminDashboardPage() {
                           </td>
                           <td className="px-4 py-3 text-secondary">{b.ticket_quantity}</td>
                           <td className="px-4 py-3 font-semibold text-main">
-                            {formatCurrency(b.total_amount)}
+                            <span className="text-emerald-300 font-semibold">Free</span>
                           </td>
                           <td className="px-4 py-3">
                             <span
@@ -1301,17 +1301,7 @@ export default function AdminDashboardPage() {
                 className="w-full rounded-xl border border-subtle bg-main px-3 py-2.5 text-sm text-main focus:border-[#3B82F6] focus:outline-none"
               />
             </div>
-            <div className="grid grid-cols-2 gap-3">
-              <input
-                id="admin-event-price"
-                name="ticket_price"
-                type="number"
-                min="0"
-                placeholder="Price (₹)"
-                value={newEvent.ticket_price}
-                onChange={(e) => setNewEvent({ ...newEvent, ticket_price: e.target.value })}
-                className="w-full rounded-xl border border-subtle bg-main px-4 py-2.5 text-sm text-main focus:border-[#3B82F6] focus:outline-none"
-              />
+            <div>
               <input
                 id="admin-event-seats"
                 name="total_seats"

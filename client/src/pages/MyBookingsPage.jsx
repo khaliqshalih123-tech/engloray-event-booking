@@ -273,8 +273,8 @@ export default function MyBookingsPage() {
                         </div>
 
                         <div className="flex flex-wrap items-center gap-2 sm:flex-col sm:items-end">
-                          <span className="font-heading text-lg font-bold text-main">
-                            ₹{Number(booking.total_amount).toLocaleString('en-IN')}
+                          <span className="font-heading text-base font-bold text-emerald-400">
+                            Free Entry
                           </span>
                           <div className="flex gap-2">
                             {booking.booking_status === 'confirmed' && (

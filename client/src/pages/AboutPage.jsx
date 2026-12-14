@@ -133,10 +133,10 @@ export default function AboutPage() {
                 <div className="mt-6 flex items-center justify-between gap-4 border-t border-white/15 pt-5">
                   <div>
                     <span className="block text-[10px] uppercase tracking-wider text-[#94A3B8]">
-                      Tickets from
+                      Registration
                     </span>
-                    <span className="font-heading text-2xl font-bold text-neon-gradient">
-                      ₹999
+                    <span className="font-heading text-xl font-bold text-neon-gradient sm:text-2xl">
+                      Free Entry
                     </span>
                   </div>
 
@@ -195,8 +195,8 @@ export default function AboutPage() {
         >
           {[
             {
-              title: 'Zero Hidden Fees',
-              desc: 'Transparent ₹ pricing from event discovery all the way through checkout.',
+              title: 'Free Event Registration',
+              desc: 'Reserve seats quickly with zero fees or payment required from discovery to pass.',
             },
             {
               title: 'Cryptographic QR Passes',
